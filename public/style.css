@@ -14,7 +14,7 @@ section { margin: 0 0 30px; }
 h2 { font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin: 0 0 10px; }
 .about { max-width: 68ch; color: var(--ink-2); margin: 0; }
 
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 16px; }
+.grid { display: grid; align-items: start; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 16px; }
 .card { border: 2px solid var(--rule); display: flex; flex-direction: column; background: #fff; min-width: 0; }
 .card h3 { font-size: 17px; margin: 0; padding: 8px 12px; border-bottom: 2px solid var(--rule); background: var(--head); }
 .card h3 a { color: var(--ink); }
@@ -37,3 +37,13 @@ footer a { color: var(--muted); }
 .list a { font-weight: 600; overflow-wrap: anywhere; }
 .list .meta { color: var(--muted); font-size: 13px; }
 .list .empty { color: var(--muted); }
+
+/* Project cards fold: the title bar alone, click to show the screenshot and description */
+details.card summary { list-style: none; cursor: pointer; }
+details.card summary::-webkit-details-marker { display: none; }
+details.card summary h3 { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+details.card summary h3::after { content: "+"; font-size: 20px; line-height: 1; font-weight: 400; }
+details.card[open] summary h3::after { content: "\2212"; }
+details.card:not([open]) summary h3 { border-bottom: 0; }
+details.card summary:hover h3 { background: #e9ebef; }
+details.card summary:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
