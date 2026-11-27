@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://raiyanchoudhury.com/thumbs/world-economy-atlas.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <main>
@@ -29,50 +29,54 @@
     </nav>
   </header>
 
-  <section>
-    <h2>About</h2>
-    <p class="about">I'm a student at Duke (class of 2027) studying economics. Broadly, I'm interested in investing (public equities) and like to spend my free time tinkering away on various side projects, which I list below.</p>
-  </section>
+  <div class="layout">
+    <div class="main-col">
+    <section>
+      <h2>About</h2>
+      <p class="about">I'm a student at Duke (class of 2027) studying economics. Broadly, I'm interested in investing (public equities) and like to spend my free time tinkering away on various side projects, which I list below.</p>
+    </section>
 
-  <section>
-    <h2>Projects</h2>
-    <div class="grid">
-      <details class="card">
-        <summary><h3>World Economy Atlas</h3></summary>
-        <a class="shot" href="https://atlas.raiyanchoudhury.com/" tabindex="-1" aria-hidden="true"><img src="thumbs/world-economy-atlas.jpg" alt="" width="960" height="600" loading="lazy"></a>
-        <div class="body">
-          <p>A 3D world map of trade, supply chains, food, energy, minerals and shipping, with IMF forecasts, a shock simulator and quizzes.</p>
-          <div class="actions"><a href="https://atlas.raiyanchoudhury.com/">Open →</a></div>
-        </div>
-      </details>
-      <details class="card">
-        <summary><h3>SMX Manager</h3></summary>
-        <a class="shot" href="https://smxmanager.raiyanchoudhury.com/" tabindex="-1" aria-hidden="true"><img src="thumbs/smx-manager.jpg" alt="" width="960" height="600" loading="lazy"></a>
-        <div class="body">
-          <p>A supercross and motocross team-manager game: pick a team, set race strategy and manage riders lap by lap.</p>
-          <div class="actions"><a href="https://smxmanager.raiyanchoudhury.com/">Play →</a></div>
-        </div>
-      </details>
+    <section>
+      <h2>Projects</h2>
+      <div class="grid">
+        <details class="card">
+          <summary><h3>World Economy Atlas</h3></summary>
+          <a class="shot" href="https://atlas.raiyanchoudhury.com/" tabindex="-1" aria-hidden="true"><img src="thumbs/world-economy-atlas.jpg" alt="" width="960" height="600" loading="lazy"></a>
+          <div class="body">
+            <p>A 3D world map of trade, supply chains, food, energy, minerals and shipping, with IMF forecasts, a shock simulator and quizzes.</p>
+            <div class="actions"><a href="https://atlas.raiyanchoudhury.com/">Open →</a></div>
+          </div>
+        </details>
+        <details class="card">
+          <summary><h3>SMX Manager</h3></summary>
+          <a class="shot" href="https://smxmanager.raiyanchoudhury.com/" tabindex="-1" aria-hidden="true"><img src="thumbs/smx-manager.jpg" alt="" width="960" height="600" loading="lazy"></a>
+          <div class="body">
+            <p>A supercross and motocross team-manager game: pick a team, set race strategy and manage riders lap by lap.</p>
+            <div class="actions"><a href="https://smxmanager.raiyanchoudhury.com/">Play →</a></div>
+          </div>
+        </details>
+      </div>
+    </section>
     </div>
-  </section>
 
-  <div class="boxes">
-    <section class="box" id="writing">
-      <h3>Writing</h3>
-      <ul class="list">
-        <!-- One <li> per piece, newest first, for example:
-        <li><a href="https://…">Title of the piece</a><span class="meta">Nov 2026 · Substack</span></li> -->
-        <li class="empty">Nothing published yet.</li>
-      </ul>
-    </section>
-    <section class="box" id="personal">
-      <h3>Personal</h3>
-      <ul class="list">
-        <!-- Things worth reading, watching or using, for example:
-        <li><a href="https://…">Name</a><span class="meta">Blog · why it's good</span></li> -->
-        <li class="empty">Coming soon.</li>
-      </ul>
-    </section>
+    <aside class="boxes" aria-label="Writing and personal">
+      <section class="box" id="writing">
+        <h3>Writing</h3>
+        <ul class="list">
+          <!-- One <li> per piece, newest first, for example:
+          <li><a href="https://…">Title of the piece</a><span class="meta">Nov 2026 · Substack</span></li> -->
+          <li class="empty">Nothing published yet.</li>
+        </ul>
+      </section>
+      <section class="box" id="personal">
+        <h3>Personal</h3>
+        <ul class="list">
+          <!-- Things worth reading, watching or using, for example:
+          <li><a href="https://…">Name</a><span class="meta">Blog · why it's good</span></li> -->
+          <li class="empty">Coming soon.</li>
+        </ul>
+      </section>
+    </aside>
   </div>
 
   <footer>Plain HTML and CSS, deployed from <a href="https://github.com/raiyancho/portfolio">github.com/raiyancho/portfolio</a> with Cloudflare Pages.</footer>
