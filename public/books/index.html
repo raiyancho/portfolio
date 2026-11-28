@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Books · Raiyan Choudhury</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css?v=6">
+<style>
+  .game-list { margin: 0; padding: 0; list-style: none; counter-reset: g; }
+  .game-list li { counter-increment: g; display: flex; gap: 12px; padding: 6px 12px; border-top: 1px solid var(--line); }
+  .game-list li:first-child { border-top: 0; }
+  .game-list li::before { content: counter(g); width: 2rem; flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="sub" style="margin:0 0 6px"><a href="/">← Raiyan Choudhury</a></p>
+    <h1>Books</h1>
+    <p class="sub">Books I've read</p>
+  </header>
+  <section class="box">
+    <!-- One <li> per book, in any order. -->
+    <ul class="game-list">
+      <li>Margin of Safety</li>
+      <li>Expectations Investing</li>
+      <li>The Most Important Thing</li>
+      <li>Value Investing</li>
+      <li>Elon Musk</li>
+      <li>Pet Sematary</li>
+      <li>The Measure</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
