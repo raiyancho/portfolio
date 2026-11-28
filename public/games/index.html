@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Board games · Raiyan Choudhury</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css?v=6">
+<style>
+  .game-list { margin: 0; padding: 0; list-style: none; counter-reset: g; }
+  .game-list li { counter-increment: g; display: flex; gap: 12px; padding: 6px 12px; border-top: 1px solid var(--line); }
+  .game-list li:first-child { border-top: 0; }
+  .game-list li::before { content: counter(g); width: 2rem; flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="sub" style="margin:0 0 6px"><a href="/">← Raiyan Choudhury</a></p>
+    <h1>Board games</h1>
+    <p class="sub">Games I own and play</p>
+  </header>
+  <section class="box">
+    <!-- One <li> per game, in any order. -->
+    <ul class="game-list">
+      <li>Terraforming Mars</li>
+      <li>Carcassonne</li>
+      <li>Great Western Trail</li>
+      <li>Dune: Imperium – Uprising</li>
+      <li>Brass: Lancashire</li>
+      <li>Catan</li>
+      <li>Monopoly</li>
+      <li>Santorini</li>
+      <li>Targi</li>
+      <li>7 Wonders Duel</li>
+      <li>Tigris &amp; Euphrates</li>
+      <li>Sky Team</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
